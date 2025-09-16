@@ -1,0 +1,73 @@
+#,Song,Artist,Popularity,BPM,Genres,Parent Genres,Album,Album Date,Time,Dance,Energy,Acoustic,Instrumental,Happy,Speech,Live,Loud (Db),Key,Time Signature,Added At ,Spotify Track Id,Album Label,Camelot,ISRC
+1,"Friend Like Me","DCappella",31,105,"","","DCappella",2018-11-16,02:19,74,74,32,0,85,0,10,-5,D,4,2021-05-13,4Q52FZXwg6MzwdqF4kdAyq,"Walt Disney Records",10B,USWD11890523
+2,"Everybody Talks","Tufts Beelzebubs",0,161,"","","Helix",2013-10-11,02:40,57,65,14,0,72,10,10,-7,D#/E♭,4,2020-08-21,1Ww2X89SP4AuRAMvLKdR8h,"A Cappella Records",5B,USE830908345
+3,"Don't Stop Believin'","The Clef Hangers",0,122,"","","Time Out",2011-07-29,04:05,54,79,21,0,48,0,10,-4,D#/E♭,4,2020-08-21,4nMMsOkmjoRAOCGASEDlCE,"The Clef Hangers",5B,USE830901550
+4,"Some Nights","The Pitchforks",0,108,"","","Refraction",2013-01-11,04:03,62,77,31,0,38,0,10,-6,C,4,2020-08-21,5pCcfGDsQdnW26GkLoYNNH,"A Cappella Records",8B,USE830903989
+5,"Good Time","BYU Vocal Point",7,125,"","","Spectrum",2014-04-08,02:54,69,55,2,0,80,0,30,-5,D,4,2020-08-21,3j2haa2KE5LB0Rhn7sMdkZ,"BYU Records",10B,QMRB31400006
+6,"Crazy","The Dartmouth Aires",25,111,"","","Extraordinaire",2009-05-31,03:01,77,52,30,0,78,0,10,-8,A#/B♭ minor,4,2020-08-21,6ij0QnFnUDGsXvHKn8txSp,"The Dartmouth Aires",3A,ushm20944698
+7,"You Belong With Me","University of Rochester YellowJackets",19,138,"","","Bad Bromance",2010-10-05,03:23,68,71,21,0,41,0,10,-5,D,4,2020-08-21,2Z0NPlFmEVzBBjVaBu0R2T,"University of Rochester YellowJackets",10B,uscgh1141382
+8,"Scream","Eight Beat Measure",0,130,"","","Polarized",2016-05-09,03:25,69,53,4,0,32,0,0,-7,G#/A♭,4,2020-08-21,1voB0LesL8k6LAPODmm5Ib,"Eight Beat Measure",4B,USE831563589
+9,"We Built This City","The Harvard Opportunes",16,144,"","","Off The Page",2008-06-12,04:13,67,75,24,0,76,0,0,-5,F,4,2020-08-21,72gPrydMPChYf9xmY9Vy4Z,"The Harvard Opportunes",7B,uscgj0832960
+10,"Wonderwall","Straight No Chaser",21,80,"christmas","Pop","With a Twist (Deluxe)",2010-04-13,02:52,49,38,80,0,51,0,20,-10,F#/G♭ minor,4,2020-08-21,0Fd7AwAyMJ1BZuOj7YbJwP,"Atco/Atlantic",11A,USAT21000320
+11,"I'm Yours / Somewhere over the Rainbow - EP Version","Straight No Chaser",31,77,"christmas","Pop","Christmas Cheers (Deluxe)",2009-11-02,03:34,43,31,78,0,42,0,10,-8,C,4,2020-03-24,1dlvJVzqW8BKVQauN8d3o5,"Atco/Atlantic",8B,USAT20901716
+12,"Daft Punk","Pentatonix",54,133,"christmas","Pop","PTX, Vol. 2",2013-11-05,04:08,72,62,0,0,72,0,10,-8,B minor,4,2020-03-24,6ukvsBzq4d1vBsAUmz7ZVt,"RCA Records Label",10A,US4DG1300067
+13,"Bad Romance","On The Rocks",0,120,"","","A Fifth",2010-06-22,04:37,67,72,22,0,49,0,10,-6,A minor,4,2020-03-24,1Gdq70zftwyR7AicLQ4lBY,"A Cappella Records",8A,USE830900168
+14,"Don't You Worry Child","The Nor'easters, Ty Myers, Shams Ahmed, Beejul Khatri, Jillian Gleason",0,130,"","","Equilibrium",2013-11-17,03:26,41,72,9,0,9,0,10,-7,E,4,2020-03-24,36tphaZxBpQouFhUWFi8sZ,"The Nor'easters",12B,USE830910118
+15,"Starships","Pentatonix",37,128,"christmas","Pop","PTX, Vol. 1",2012-06-26,03:02,69,68,2,0,72,0,40,-7,F#/G♭ minor,4,2020-03-24,28KAxjOTAnnGjGpC2Qx8gn,"RCA Records Label",11A,US4DG1200140
+16,"Sweet Caroline","Tufts Beelzebubs",0,132,"","","Right Round / Sweet Caroline - Single",2011-10-13,01:52,56,31,77,0,21,0,10,-9,C,4,2020-03-24,6RPb92J2rlqC1DK7BWIgpF,"A Cappella Records",8B,USE830901802
+17,"Call Me Maybe","The Duke's Men",0,120,"","","Busted.",2012-10-23,03:32,68,68,62,0,71,0,0,-5,D,4,2020-03-24,7bOZoIFfuNRfB7PNTUmStw,"A Cappella Records",10B,USE830903245
+18,"Halo","Pitch Slapped",24,75,"","","Voices Only 2011 College A Cappella (Volume 1)",2011-07-18,04:38,41,66,45,0,27,0,10,-7,G,4,2020-03-24,5Qm8Ll86HwwH6U2ZLWOINf,"Voices Only A Cappella",9B,TCAAZ1143517
+19,"Timber (feat. Emoni Wilkins)","Acoustikats, Emoni Wilkins",27,130,"","","The Acoustikats",2014-03-11,03:31,62,80,21,0,68,0,10,-7,G#/A♭ minor,4,2020-03-24,3rFhrvzer3WhYvEr23abuJ,"Acoustikats",1A,uscgj1403204
+20,"Moves Like Jagger","UGA Noteworthy",25,98,"","","Ladies First",2012-05-04,03:49,69,63,42,0,65,0,0,-6,C minor,4,2020-03-24,2nwlwdLORtffXWuIvA7Jlo,"Uga Noteworthy",5A,uscgj1296422
+21,"Call Me Maybe / What Makes You Beautiful","Hyannis Sound",28,125,"","","Over the Bridge",2013-06-01,04:00,47,65,22,0,57,10,20,-8,D,4,2020-03-24,2qeGhGYTC0quepUOceljDH,"That's My Mama Records",10B,FR6V81912874
+22,"Haven't Met You Yet","The Whiffenpoofs",0,132,"","","The Best Whiffenpoofs Ever",2010-11-30,02:55,40,28,93,0,63,0,10,-9,C♯/D♭,4,2020-03-24,54Uhs3dYh6H68SkoIfrZAT,"A Cappella Records",3B,USE830900601
+23,"Sail / Feeling Good","Vanderbilt Melodores",0,74,"","","Encore",2013-05-03,03:30,41,36,42,0,19,0,10,-9,C♯/D♭,4,2020-03-24,7KJ7vTqc1lkJBxnD8l89AF,"A Cappella Records",3B,USE830904985
+24,"Breakeven","Pitch Slapped",0,92,"","","Pitch Slapped - EP",2011-04-08,03:17,62,62,37,0,59,0,10,-6,A#/B♭,4,2020-03-24,6VXLQHs49KvnSQXaPrCBQh,"A Cappella Records",6B,USE830901010
+25,"Wavin' Flag","Bruin Harmony",24,76,"","","Voices Only 2011 College A Cappella (Volume 1)",2011-07-18,03:38,62,70,8,0,57,0,10,-7,C,4,2020-03-24,6BD5WOnteROTkteFwr2NAG,"Voices Only A Cappella",8B,TCAAZ1143493
+26,"Party in the USA","Signature A Cappella",0,102,"","","Take Flight",2011-11-17,02:48,65,79,69,0,52,0,60,-3,F,4,2020-03-24,1zT1IpXxnuYj1eC6NpN20T,"A Cappella Records",7B,USE830901889
+27,"Defying Gravity","Washington University Stereotypes",28,77,"","","Tongue Tied",2011-12-01,03:52,45,47,68,0,21,0,0,-7,D#/E♭,4,2020-03-24,5rbOLgXDaMbQnPS5TgBsYv,"Washington University Stereotypes",5B,TCABC1107135
+28,"Domino","Academical Village People",16,127,"","","Sorry for the Noise",2013-05-20,03:54,71,67,1,0,83,0,20,-8,C♯/D♭,4,2020-03-24,5xaO0X7lb1YOUkA1yaYpvf,"Academical Village People",3B,TCABO1319675
+29,"Clarity","The Madison Project",8,128,"","","The Madison Project",2013-04-20,04:39,45,60,35,0,41,0,10,-7,C♯/D♭,4,2020-03-24,0wCSHFepZAuTWv1g3XYRqr,"The Madison Project",3B,ushm81342603
+30,"Ace of Base Medley","The Madison Project",0,100,"","","The Khaki Album",2005-04-29,03:27,74,64,67,0,88,0,10,-5,G,4,2020-03-24,0uWXhZQKseuPbR0zt5njkZ,"The Madison Project",9B,USDHM0800431
+31,"Piece Of My Heart","Pentatonix",7,151,"christmas","Pop","The Sing-Off: Season 3: Episode 4 - Current Hits & 60's Favorites",2011-10-10,01:57,41,67,29,0,74,10,30,-6,C♯/D♭,4,2020-02-22,5W3h7fcxLmYj533ok76vMC,"Epic",3B,USSM11105481
+32,"Honey, I'm Good.","Tufts Beelzebubs",0,122,"","","In The Book",2015-10-09,03:06,79,63,18,0,62,0,10,-7,A,4,2019-12-13,2pXwjXFHcX7S7gCLSU91zi,"Tufts Beelzebubs",11B,USE831509310
+33,"Who Do You Love","Tufts Beelzebubs",35,107,"","","Reboot",2017-04-28,03:52,71,55,11,0,53,0,0,-7,C♯/D♭,4,2019-12-13,5H8R0llXeLDKXol9LHK1uD,"Tufts Beelzebubs",3B,TCADA1768672
+34,"Come Sail Away","Tufts Beelzebubs",0,123,"","","Pandæmonium",2011-10-13,05:36,38,52,63,0,19,0,20,-8,C,3,2019-12-13,2TmWgYDevPOukQGNJPeZrN,"A Cappella Records",8B,USE830901788
+35,"OctaHate","Sweet Signatures",0,162,"","","Home Sweet Home",2016-11-12,03:25,44,47,48,0,36,0,10,-6,F#/G♭,4,2019-12-13,2kItbdlOttVr8EPdOfnugy,"Sweet Signatures",2B,USY281606348
+36,"Trumpets","Sweet Signatures",0,87,"","","Home Sweet Home",2016-11-12,03:22,33,64,48,0,54,0,20,-7,C,4,2019-12-13,2Caw1aqvNROLuPDIcAtQkD,"Sweet Signatures",8B,USY281606349
+37,"Happy Ending","Sweet Signatures",0,96,"","","Love Affair",2010-11-20,04:37,55,66,34,0,27,0,0,-6,C♯/D♭,4,2019-12-13,0V5UmJN4qziC4OnVepiH8I,"Sweet Signatures",3B,USE830900539
+38,"The Ri-Mix","Sweet Signatures",2,123,"","","The Ri-Mix",2017-07-28,03:24,39,47,9,0,37,0,20,-7,F#/G♭,4,2019-12-13,2ZddqH70Ogn8G4t30VWbff,"Liquid 5th Productions",2B,ushm21785796
+39,"Titanium","Voices in Your Head",0,126,"","","The Singles: In My Mind",2014-05-16,03:57,65,50,36,0,46,0,10,-7,C minor,4,2019-12-13,65pNt1GsAUNVwCvsMXz976,"Voices in Your Head",5A,USE830924039
+40,"We Found Love","Voices in Your Head",0,134,"","","The Singles: In My Mind",2014-05-16,03:45,29,37,90,0,8,0,0,-10,F#/G♭,4,2019-12-13,5Kn4J8NqVJbV5Go1Th49xn,"Voices in Your Head",2B,USE830924040
+41,"Right Round","Tufts Beelzebubs",0,125,"","","Right Round / Sweet Caroline - Single",2011-10-13,03:20,72,67,47,0,76,0,70,-7,G,4,2019-12-13,3lMgDXevaVWoxG32VBzq3C,"A Cappella Records",9B,USE830901801
+42,"Hey Juliet","Tufts Beelzebubs",0,108,"","","Helix",2013-10-11,02:35,69,82,7,0,96,0,10,-6,C♯/D♭,4,2019-12-13,4TGNZ2tqmX9wX9aolUmuZq,"A Cappella Records",3B,USE830908353
+43,"Danger Zone","Tufts Beelzebubs",19,157,"","","Full Rally",2018-06-01,02:43,48,70,15,0,80,0,0,-8,G#/A♭,4,2019-12-13,4rRVLDm51WBZfeFv7mLukS,"Tufts University Beelzebubs",4B,TCADQ1897306
+44,"24k Magic","Tufts Beelzebubs",17,107,"","","Reboot",2017-04-28,03:27,83,71,14,0,57,0,10,-6,F minor,4,2019-12-13,2gz6bvFjXsPr3SWpWStBKR,"Tufts Beelzebubs",4A,TCADA1768661
+45,"Let's Get It Started","Tufts Beelzebubs",0,108,"","","Shedding",2011-10-13,03:30,92,70,17,0,84,0,40,-9,D,4,2019-12-13,7093pPKIxu37sqA8wgg9gy,"A Cappella Records",10B,USE830901761
+46,"We Are Young","Tufts Beelzebubs",0,177,"","","Four Seconds",2014-08-27,03:38,39,43,32,0,40,0,10,-8,C♯/D♭ minor,4,2019-12-13,5G2J5xbOQqt9WoxERJFQ9L,"Tufts Beelzebubs",12A,USE830933674
+47,"Bump 'N' Grind","Tufts Beelzebubs",0,130,"","","BATTLE",2011-10-13,03:53,57,50,55,0,49,0,50,-8,E,4,2019-12-13,2llHedRdLH1VcrVO8jEbc1,"A Cappella Records",12B,USE830901807
+48,"City of Blinding Lights","Tufts Beelzebubs",0,144,"","","Pandæmonium",2011-10-13,05:32,57,89,31,0,53,0,10,-6,G#/A♭,4,2019-12-13,5Jb9jpCeLwf9vDmkQDaO19,"A Cappella Records",4B,USE830901777
+49,"Refuge/Waiting on the World to Change","Tufts Beelzebubs",0,90,"","","Four Seconds",2014-08-27,03:07,56,65,21,0,61,0,30,-7,C♯/D♭,4,2019-12-13,1NAM44PG5LJPfiVod8SOud,"Tufts Beelzebubs",3B,USE830933671
+50,"Where Does the Money Come From","Tonic Sol-Fa",3,96,"","","Just One of Those Days",2009-01-01,02:34,75,82,26,0,75,0,30,-7,A,4,2019-12-13,1MZ13qRfhjdw09xxUuZcWy,"Oklahoma Wind Music",11B,USCGJ0962353
+51,"Gone Gone Gone (Done Moved On)","Tonic Sol-Fa",1,92,"","","Just One of Those Days",2009-01-01,02:22,69,89,4,4,92,0,10,-6,B minor,4,2019-12-13,25yslLVjoBO2vfI4ZMiRBH,"Oklahoma Wind Music",10A,USCGJ0962346
+52,"I've Got a Woman / What I Got","Tonic Sol-Fa",2,91,"","","Original",2015-06-01,03:35,75,85,6,0,91,0,20,-4,C♯/D♭,4,2019-12-13,1CUq3RMJ0DJlmrNwQMNy2h,"Oklahoma Wind Music",3B,USDY41503301
+53,"Learning to Fly","Tonic Sol-Fa",1,184,"","","Twenty One",2012-10-01,04:13,29,14,85,0,35,0,10,-7,C,4,2019-12-13,3Sku95A3iDMH5S5Mxl6K9x,"Oklahoma Wind Music",8B,US47W1210008
+54,"Shut up and Dance","Straight No Chaser",32,127,"christmas","Pop","The New Old Fashioned (Deluxe)",2015-10-30,02:47,71,59,23,0,68,0,0,-6,C♯/D♭,4,2019-12-13,4Q4G6wehDTKF8iHFC7L5pT,"Atlantic Records",3B,USAT21503334
+55,"The Movie Medley","Straight No Chaser",23,114,"christmas","Pop","The New Old Fashioned (Deluxe)",2015-10-30,05:47,44,27,57,0,33,0,10,-8,C,4,2019-12-13,0eNQyvcZa2VxXRBTaTlaYN,"Atlantic Records",8B,USAT21503336
+56,"Somebody That I Used to Know","Straight No Chaser",23,132,"christmas","Pop","Under the Influence (Ultimate Edition)",2013-05-07,03:15,69,46,28,0,60,0,10,-7,D minor,4,2019-12-13,7Gj6r4GEk2K1NqEI3MUmKS,"Atlantic Records",7A,USAT21300504
+57,"Total Eclipse of the Heart","Straight No Chaser",20,140,"christmas","Pop","Six Pack Volume 3",2017-07-21,04:05,51,46,45,0,26,0,20,-8,F,4,2019-12-13,2voXOBgBlwxoRiYVAWtvqm,"Atlantic Records",7B,USAT21701300
+58,"All Time Low","Straight No Chaser",13,92,"christmas","Pop","Six Pack Volume 3",2017-07-21,02:49,48,36,69,0,54,0,20,-8,A minor,4,2019-12-13,2cZfUdwZKnDAd0YizGZ4d1,"Atlantic Records",8A,USAT21700991
+59,"Let's Get It On - EP Version","Straight No Chaser",8,83,"christmas","Pop","Six Pack: Volume 2",2011-11-28,03:32,56,44,73,0,47,0,10,-7,C♯/D♭,4,2019-12-13,4CltrnigJLdFlao3Q4skH3,"Atco/Atlantic",3B,USAT21103576
+60,"Twistin' the Night Away","Straight No Chaser",17,157,"christmas","Pop","Six Pack Volume 3",2017-07-21,03:14,65,37,37,0,83,0,10,-7,F#/G♭ minor,4,2019-12-13,0nWAtYKh0e8CCrxUbz8yYO,"Atlantic Records",11A,USAT21701301
+61,"That's What I Like","Straight No Chaser",12,135,"christmas","Pop","Six Pack Volume 3",2017-07-21,03:25,86,55,12,0,88,10,0,-5,C♯/D♭,4,2019-12-13,61Biddz21dmsNuuE55WN3K,"Atlantic Records",3B,USAT21700992
+62,"Get Ready - EP Version","Straight No Chaser",9,160,"christmas","Pop","Six Pack: Volume 2",2011-11-28,02:46,56,74,4,0,51,0,20,-6,C♯/D♭ minor,4,2019-12-13,4Q3ijSyMxQiCLv3NFIMGXC,"Atco/Atlantic",12A,USAT21103575
+63,"Don't Dream It's Over","Straight No Chaser",15,90,"christmas","Pop","With a Twist (Deluxe)",2010-04-13,03:17,65,51,44,0,78,0,30,-11,C minor,4,2019-12-13,3g5GqT7jPcnDZsZekCT7Wa,"Atco/Atlantic",5A,USAT21000315
+64,"Beyoncé Medley","Straight No Chaser",10,97,"christmas","Pop","Six Pack Volume 3",2017-07-21,03:27,80,63,3,0,55,10,10,-5,D,4,2019-12-13,1Wk7akZFA0uZiCSxsI5lAl,"Atlantic Records",10B,USAT21700993
+65,"Waka Waka (This Time for Africa)","University of Rochester YellowJackets",24,127,"","","Voices Only 2013 College A Cappella, Vol. 1",2013-08-01,03:20,73,74,18,0,81,10,10,-6,C♯/D♭,4,2019-12-13,37x7PLzv5rAxTZAgfCInUx,"Voices Only A Cappella",3B,TCABP1338569
+66,"Pompeii","Juxtaposition",0,127,"","","The Juxta EP",2014-04-04,03:22,59,77,26,0,61,0,0,-5,A,4,2019-12-13,5ZOQhiUTt4UtjME5GhtYeA,"Juxtaposition",11B,USE830918327
+67,"Fireflies","University of Rochester Midnight Ramblers",0,89,"","","BOCA 2011: Best Of College A Cappella",2011-01-11,03:39,45,50,31,0,53,0,10,-8,D#/E♭,4,2019-12-13,30DjVCWYDtWlKFLJ2wQIvl,"Varsity Vocals",5B,USE830900643
+68,"Without You","The Virginia Gentlemen",29,128,"","","Guys in Ties",2012-11-02,03:30,60,58,28,0,20,0,10,-5,D,4,2019-12-13,1jY6wbLqCcKK8kY6sd2o6z,"The Virginia Gentlemen",10B,TCABK1225526
+69,"Someone You Loved","Straight No Chaser",16,120,"christmas","Pop","Someone You Loved",2019-10-04,02:44,62,38,19,0,22,0,0,-9,C♯/D♭,4,2019-12-12,5tuTbti933whvN0gyaxmyF,"Arts Music",3B,USWB11902281
+70,"Livin' la Vida Loca","Straight No Chaser",19,176,"christmas","Pop","One Shot",2018-11-02,03:21,56,76,1,0,74,0,20,-5,C♯/D♭ minor,4,2019-12-12,1tDO54jnekVbkyqDHi0K92,"Atlantic Records",12A,USAT21811207
+71,"Rhythm of Love / Can't Help Falling in Love - EP Version","Straight No Chaser",28,85,"christmas","Pop","Six Pack: Volume 2",2011-11-28,03:33,56,76,20,0,69,0,0,-6,G#/A♭,4,2019-12-12,2gUJHhcjHiozaETPvjezUy,"Atco/Atlantic",4B,USAT21103572
+72,"When a Man Loves a Woman","Straight No Chaser",14,168,"christmas","Pop","One Shot",2018-11-02,03:38,28,40,42,0,36,0,10,-5,C♯/D♭,3,2019-12-12,3xqZNRDabu8uyDzakwXqmz,"Atlantic Records",3B,USAT21811213
